@@ -2,7 +2,7 @@
 
 A practice project exploring LSTM models for commodity return prediction using a Kaggle dataset.
 
-## Project Overview
+# Project Overview
 
 The project explores the following approaches:
 
