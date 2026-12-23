@@ -1,0 +1,3 @@
+Model,Selected Lambda
+Joint Feature LSTM,0.1
+Joint LSTM + MLP,0.1
